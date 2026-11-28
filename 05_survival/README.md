@@ -26,6 +26,6 @@ Only treatment-naïve samples were used in this analysis.
 |---|---|
 | `cfg$inputs$metadata`, `data/meta.RDS` | Sample meta data. |
 | `results/01_tp_derivation/int/sample_gm_scores.RDS` | Sample x program scores. Row names are RNA sample IDs; columns are program IDs. |
-| `cfg$inputs$clinical`, `data/clin.RDS` | One row per `Patient`, containing `HR.signature.SBS3.pretreatment.WGS`, `residual`, `Treatment.strategy`, `Stage_FIGO2014`, `Age.at.Diagnosis`, and the **`osObj` Surv object**. |
+| `cfg$inputs$clinical`, `data/clin.RDS` | One row per `Patient`, containing `HR.signature.SBS3.pretreatment.WGS`, `residual`, `Treatment.strategy`, `Stage_FIGO2014`, `Age.at.Diagnosis`, and the `osObj` Surv object. |
 | `data/annotations/tp_program_annotations.tsv` | Program names, blocks and colors, under `cfg$annotations_dir`. |
 
