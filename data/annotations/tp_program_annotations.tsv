@@ -1,0 +1,26 @@
+program_id	program_name	block	display_order	block_color
+C20_pos	Anabolic G1/S	Cell cycle	1	#9c3858
+C01_neg	Replication-Repair	Cell cycle	2	#9c3858
+C17_neg	CCNE1-FOXM1	Cell cycle	3	#9c3858
+C16_pos	Chromatin-Mitosis	Cell cycle	4	#9c3858
+C02_pos	Canonical IFN	Interferon response	5	#02bfa2
+C13_pos	IFN-Inflammatory	Interferon response	6	#02bfa2
+C21_pos	IFN-MHC I	Interferon response	7	#02bfa2
+C04_pos	Mes-ECM	Mesenchymal states	8	#fa6f5a
+C14_pos	Inflam-Mes	Mesenchymal states	9	#fa6f5a
+C18_pos	Dev-Mes	Mesenchymal states	10	#fa6f5a
+C15_pos	Mechano-EMP	Epithelial and cytoskeletal plasticity	11	#a376b1
+C22_pos	Stress-Hypoxia	Epithelial and cytoskeletal plasticity	12	#a376b1
+C16_neg	Epithelial Cohesion	Epithelial and cytoskeletal plasticity	13	#a376b1
+C24_pos	Rho-Cytoskeletal	Epithelial and cytoskeletal plasticity	14	#a376b1
+C09_pos	NF-κB-Inflammatory	Inflammatory regulation	15	#20854EFF
+C18_neg	Inflammatory Restraint	Inflammatory regulation	16	#20854EFF
+C06_pos	Lipid Metabolism	Lipid metabolism	17	#d1bd24
+C08_pos	Oncofetal Stemness	Lineage and developmental states	18	#d6a165
+C10_pos	Secretory Epithelium	Lineage and developmental states	19	#d6a165
+C03_pos	Motile Cilia	Lineage and developmental states	20	#d6a165
+C05_pos	Skeletal Myogenesis	Lineage and developmental states	21	#d6a165
+C12_pos	HOX-Chromatin	Lineage and developmental states	22	#d6a165
+C24_neg	Translation-OXPHOS	Translation and bioenergetics	23	gray
+C13_neg	Ribosomal Translation	Translation and bioenergetics	24	gray
+C12_neg	Mitochondrial OXPHOS	Translation and bioenergetics	25	gray
